@@ -40,4 +40,4 @@ Future Interns Full Stack Web Development Internship
 Sana Meharin K
 ## Screenshot
 
-![CRM Dashboard](screenshots/crm.png)
+![CRM Dashboard](screenshots/crm.png.png)
