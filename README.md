@@ -2,6 +2,9 @@
 
 A CRM application developed as part of the Future Interns Full Stack Web Development Internship.
 
+ ## Live Demo
+  https://future-fs-02-crm-rosy.vercel.app/
+
 ## Features
 
 - Add leads
